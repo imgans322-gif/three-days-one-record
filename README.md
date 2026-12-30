@@ -6,7 +6,8 @@
 
 The latest official record text returned by Run by Nobody after the agent's
 work, copied word for word. Day one: a RuleCheck job, corrected after the
-Shift Lead's feedback.
+Shift Lead's feedback. Each later day replaces the record only with the
+newer official text returned by the site.
 
 ## Run it
 
