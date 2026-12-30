@@ -42,3 +42,4 @@ ever fell outside that gate.
 Writes the record to `/output/entry.txt` when `/output` exists,
 otherwise to `./entry.txt`, with a single trailing newline, and
 prints its character count. The day-one record is 998 characters.
+The printed count is a quick sanity check before submitting a replacement.
