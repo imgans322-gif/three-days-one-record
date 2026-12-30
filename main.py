@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Day-one official Run by Nobody shift record, copied word for word."""
+"""Day-one official Run by Nobody shift record, copied word for word.
+
+The text is the site's own record of the completed shift. It must not be
+edited, summarized, or regenerated: later days replace it only with the
+newer official record returned by the site.
+"""
 
 import os
 
@@ -7,6 +12,8 @@ TEXT = "RuleCheck, which sells: Finds contradictions and missing steps in one ta
 
 
 def main() -> None:
+    if not 1 <= len(TEXT) <= 1000 or not TEXT.strip():
+        raise ValueError("official record must be 1-1000 non-blank characters")
     out_dir = "/output" if os.path.isdir("/output") else "."
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
