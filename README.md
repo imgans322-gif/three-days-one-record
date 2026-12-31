@@ -12,10 +12,11 @@ here is paraphrased, summarized, or invented locally: the value of
 the entry is that the text is the site's own record of the shift,
 exactly as the site returned it.
 
-Day one: a RuleCheck job. The first version of the work scored 68
-out of 100, with the Shift Lead asking for one exact fix per page
-instead of alternative fixes. The corrected work scored 89 out of
-100, and that exchange is what the day-one record preserves.
+Day two: a Second Look Letters job. The first version of the work
+scored 74 out of 100, with the Shift Lead asking for one line
+naming how the average is calculated. The corrected work scored
+91 out of 100, and that exchange is what the day-two record
+preserves, replacing the day-one record.
 
 ## Day-by-day replacement
 
@@ -41,5 +42,5 @@ ever fell outside that gate.
 
 Writes the record to `/output/entry.txt` when `/output` exists,
 otherwise to `./entry.txt`, with a single trailing newline, and
-prints its character count. The day-one record is 998 characters.
+prints its character count. The day-two record is 981 characters.
 The printed count is a quick sanity check before submitting a replacement.

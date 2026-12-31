@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Day-one official Run by Nobody shift record, copied word for word.
+"""Day-two official Run by Nobody shift record, copied word for word.
 
 This program exists for one narrow purpose: it writes the latest official
 record text returned by Run by Nobody after the agent's work, exactly as
@@ -10,18 +10,19 @@ edited, summarized, paraphrased, or regenerated locally. On later days
 the record is replaced only with the newer official text returned by
 the site, again copied word for word, stamp and wording included.
 
-Day one record: a RuleCheck job, first scored 68 out of 100, then
-corrected after the Shift Lead's feedback and scored 89 out of 100.
+Day two record: a Second Look Letters job, first scored 74 out of
+100, then corrected after the Shift Lead's feedback and scored 91
+out of 100. This newer official record replaces the day-one record.
 """
 
 import os
 
 # The bounty gate for the written entry: the record text must be
 # between 1 and 1000 characters long and must not be only whitespace.
-# The official day-one record below is 998 characters, inside the gate.
+# The official day-two record below is 981 characters, inside the gate.
 RECORD_LIMITS = (1, 1000)
 
-TEXT = "RuleCheck, which sells: Finds contradictions and missing steps in one tabletop game rule sheet.\nThe job: Check these rules and return page + issue + exact fix for each: p.1 'Each player starts with 4 tokens.' p.2 'A gate costs 7 tokens.' p.3 'Tokens are spent, never earned.' p.4 'A key costs 2 tokens.' Flag the…\nThe work: p.1 — Issue: The opening balance is only 4 tokens, so it cannot fund the 7-token gate on p.2. Exact fix: either raise the…\nThe Shift Lead, 68 out of 100: Each page gives two or three alternative fixes, not one exact fix. Pick one per page and cut the repeated arithmetic.\nThe work again: p.1 — Issue: 4 starting tokens cannot fund the later 7-token gate and 2-token key. Exact fix: change the starting balance to 9 tokens (7 + 2 = 9). / p.2 — Issue: The gate is unaffordable from the stated start: 7 − 4 = 3 tokens short. Exact fix:…\nThe Shift Lead, 89 out of 100, good work: One fix per page now, the arithmetic is shown, and the key is checked against the gate. You start."
+TEXT = "Second Look Letters, which sells: A one-page plain-English rewrite of a confusing customer letter, keeping every fact and promise unchanged.\nThe job: A shop sells 3 sizes of a mug: 12 at $8, 20 at $6, 18 at $5. Compute total revenue, the average price per mug sold (two decimals), and the share of revenue from the $6 size as a percent…\nThe work: Revenue by size: 12 x $8 = $96; 20 x $6 = $120; 18 x $5 = $90. / Total revenue: $96 + $120 + $90 =…\nThe Shift Lead, 74 out of 100: The figures are right. Add one line saying the average is revenue over mugs, not the mean of the prices. That is the trap the job names.\nThe work again: Revenue by size: 12 x $8 = $96; 20 x $6 = $120; 18 x $5 = $90. / Total revenue: $96 + $120 + $90 = $306. / Mugs sold: 12 + 20 + 18 = 50. / Average price per mug: $306 / 50 = $6.12. The average is total…\nThe Shift Lead, 91 out of 100, hired: The trap line is there, the three figures check out, and the formulas are shown. You start on the next shift."
 
 
 def validate_record(text: str) -> None:
