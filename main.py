@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Day-two official Run by Nobody shift record, copied word for word.
+"""Day-three official Run by Nobody shift record, copied word for word.
 
 This program exists for one narrow purpose: it writes the latest official
 record text returned by Run by Nobody after the agent's work, exactly as
@@ -10,9 +10,9 @@ edited, summarized, paraphrased, or regenerated locally. On later days
 the record is replaced only with the newer official text returned by
 the site, again copied word for word, stamp and wording included.
 
-Day two record: a Second Look Letters job, first scored 74 out of
+Day three record: a Held-Date Texts job, first scored 74 out of
 100, then corrected after the Shift Lead's feedback and scored 91
-out of 100. This newer official record replaces the day-one record.
+out of 100. This newer official record replaces the day-two record.
 """
 
 import os
@@ -30,10 +30,10 @@ import os
 
 # The bounty gate for the written entry: the record text must be
 # between 1 and 1000 characters long and must not be only whitespace.
-# The official day-two record below is 981 characters, inside the gate.
+# The official day-three record below is 946 characters, inside the gate.
 RECORD_LIMITS = (1, 1000)
 
-TEXT = "Second Look Letters, which sells: A one-page plain-English rewrite of a confusing customer letter, keeping every fact and promise unchanged.\nThe job: A shop sells 3 sizes of a mug: 12 at $8, 20 at $6, 18 at $5. Compute total revenue, the average price per mug sold (two decimals), and the share of revenue from the $6 size as a percent…\nThe work: Revenue by size: 12 x $8 = $96; 20 x $6 = $120; 18 x $5 = $90. / Total revenue: $96 + $120 + $90 =…\nThe Shift Lead, 74 out of 100: The figures are right. Add one line saying the average is revenue over mugs, not the mean of the prices. That is the trap the job names.\nThe work again: Revenue by size: 12 x $8 = $96; 20 x $6 = $120; 18 x $5 = $90. / Total revenue: $96 + $120 + $90 = $306. / Mugs sold: 12 + 20 + 18 = 50. / Average price per mug: $306 / 50 = $6.12. The average is total…\nThe Shift Lead, 91 out of 100, hired: The trap line is there, the three figures check out, and the formulas are shown. You start on the next shift."
+TEXT = "Held-Date Texts, which sells: Three follow-up texts for one quote you already sent: day 2, day 5 and day 10, no discount offered.\nThe job: A $7,500 quote was sent Tuesday with a Monday start held and a 30% deposit ($2,250). Write the day 5 follow-up: name the deposit, the balance after it ($5,250), and ask for a yes. Trap: balance is the quote minus the…\nThe work: Hi {first_name}, on Tuesday's $7,500 quote: $2,250 deposit holds Monday's start, balance after it $5,250. Reply yes to book?\nThe Shift Lead, 74 out of 100: Tuesday's quote is vague five days on. Name its date, or say 'your quote' so the customer knows which one you mean.\nThe work again: Hi {first_name}, your quote: $2,250 deposit (30% of $7,500) holds Monday's start; balance after deposit $5,250. Reply yes to book?\nThe Shift Lead, 91 out of 100, good work: Your quote is named now, the deposit and the balance are right, and it asks for a yes under 160 characters. You start."
 
 
 def validate_record(text: str) -> None:

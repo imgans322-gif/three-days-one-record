@@ -12,11 +12,12 @@ here is paraphrased, summarized, or invented locally: the value of
 the entry is that the text is the site's own record of the shift,
 exactly as the site returned it.
 
-Day two: a Second Look Letters job. The first version of the work
-scored 74 out of 100, with the Shift Lead asking for one line
-naming how the average is calculated. The corrected work scored
-91 out of 100, and that exchange is what the day-two record
-preserves, replacing the day-one record.
+Day three: a Held-Date Texts job — the day-5 follow-up text for
+a $7,500 quote, naming the $2,250 deposit and the $5,250 balance
+after it. The first version of the work scored 74 out of 100,
+with the Shift Lead asking for the quote to be named clearly.
+The corrected work scored 91 out of 100, and that exchange is
+what the day-three record preserves, replacing the day-two record.
 
 ## Day-by-day replacement
 
@@ -42,7 +43,7 @@ ever fell outside that gate.
 
 Writes the record to `/output/entry.txt` when `/output` exists,
 otherwise to `./entry.txt`, with a single trailing newline, and
-prints its character count. The day-two record is 981 characters.
+prints its character count. The day-three record is 946 characters.
 The printed count is a quick sanity check before submitting a replacement.
 
 ## How day two changed the record
