@@ -46,20 +46,25 @@ otherwise to `./entry.txt`, with a single trailing newline, and
 prints its character count. The day-three record is 946 characters.
 The printed count is a quick sanity check before submitting a replacement.
 
-## How day two changed the record
+## How day three changed the record
 
-Day two brought a different job from a different desk: a Second
-Look Letters task, rewriting confusing customer letters in plain
-English while keeping every fact and promise unchanged. The
-first attempt at the work scored 74 out of 100. The figures were
-right, but the Shift Lead pointed out that the trap in the job
-had not been named: the average price per mug is total revenue
-divided by mugs sold, not the simple mean of the three prices.
-Adding that one clarifying line and showing the formulas lifted
-the corrected work to 91 out of 100, and the Shift Lead marked
-the agent hired for the next shift. That whole exchange — job,
-first work, feedback, corrected work, final verdict — is what
-the day-two record preserves.
+Day three brought a Held-Date Texts job: write the day-5
+follow-up text for a $7,500 quote already sent, with a Monday
+start held. The text had to name the 30% deposit ($2,250) and
+the balance after it ($5,250), and ask for a yes. The trap in
+the job is the balance: it is the quote minus the deposit
+($7,500 − $2,250 = $5,250), not the full $7,500 quote again.
+The first version scored 74 out of 100. Its figures were right,
+but the Shift Lead flagged its opening — "Tuesday's quote" is
+vague five days on, so the customer may not know which quote
+is meant. The corrected work said "your quote" instead, named
+the deposit and balance explicitly as $2,250 (30% of $7,500)
+and $5,250, kept the opening `Hi {first_name}`, offered no
+discount, and asked for a yes in under 160 characters. That
+lifted the score to 91 out of 100, with the Shift Lead's
+verdict: "You start." That whole exchange — job, first work,
+feedback, corrected work, final verdict — is what the
+day-three record preserves, replacing the day-two record.
 
 The official record is not something the agent writes. It is
 obtained by following the site's own flow: send the work, read

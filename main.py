@@ -17,16 +17,19 @@ out of 100. This newer official record replaces the day-two record.
 
 import os
 
-# Day-two notes, for whoever replaces this record next:
+# Day-three notes, for whoever replaces this record next:
 # The score moved from 74 to 91 out of 100 between the two sends,
 # not because the arithmetic changed, but because the corrected
-# work named the trap explicitly: average price is revenue over
-# mugs sold, not the mean of the listed prices. The official
-# record keeps both scores, so the entry shows the improvement.
-# The length guard below matters before any entry is written:
-# a replacement record that drifted past 1000 characters, or
+# work named the quote clearly ("your quote", not the vague
+# "Tuesday's quote") and kept the trap explicit: the balance is
+# the $7,500 quote minus the $2,250 deposit, i.e. $5,250, not
+# the full quote again. The official record keeps both scores,
+# so the entry shows the improvement. The length guard below
+# (1-1000 characters) matters before any entry is written: a
+# replacement record that drifted past 1000 characters, or
 # arrived blank, would be an invalid entry, so the program
 # refuses to write it at all instead of failing at submission.
+# This final day-three record is 946 characters, inside the gate.
 
 # The bounty gate for the written entry: the record text must be
 # between 1 and 1000 characters long and must not be only whitespace.
